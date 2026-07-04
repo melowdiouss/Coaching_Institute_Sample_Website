@@ -1,0 +1,1 @@
+export { Zoom, type ZoomProps } from './Zoom';

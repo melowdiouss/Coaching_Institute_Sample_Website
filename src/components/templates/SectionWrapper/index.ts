@@ -1,0 +1,1 @@
+export { SectionWrapper, type SectionWrapperProps } from './SectionWrapper';

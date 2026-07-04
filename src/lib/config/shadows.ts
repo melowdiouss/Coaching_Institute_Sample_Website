@@ -1,0 +1,17 @@
+export const shadows = {
+  'elevation-0': 'none',
+  'elevation-1': '0 1px 2px 0 rgb(0 0 0 / 0.05)',
+  'elevation-2': '0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)',
+  'elevation-3': '0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)',
+  'elevation-4': '0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)',
+  'elevation-5': '0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)',
+  'elevation-6': '0 25px 50px -12px rgb(0 0 0 / 0.25)',
+  'primary-glow': '0 0 0 1px rgb(12 140 233 / 0.1), 0 4px 14px 0 rgb(12 140 233 / 0.15)',
+  'secondary-glow': '0 0 0 1px rgb(249 115 22 / 0.1), 0 4px 14px 0 rgb(249 115 22 / 0.15)',
+  'success-glow': '0 0 0 1px rgb(34 197 94 / 0.1), 0 4px 14px 0 rgb(34 197 94 / 0.15)',
+  'inner-sm': 'inset 0 1px 2px 0 rgb(0 0 0 / 0.05)',
+  'inner-md': 'inset 0 2px 4px 0 rgb(0 0 0 / 0.05)',
+  'inner-lg': 'inset 0 4px 8px 0 rgb(0 0 0 / 0.1)',
+  focus: '0 0 0 3px rgb(12 140 233 / 0.4)',
+  'focus-error': '0 0 0 3px rgb(239 68 68 / 0.4)',
+} as const;

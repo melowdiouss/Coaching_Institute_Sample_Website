@@ -1,0 +1,1 @@
+export { NavbarItem, type NavbarItemProps } from './NavbarItem';

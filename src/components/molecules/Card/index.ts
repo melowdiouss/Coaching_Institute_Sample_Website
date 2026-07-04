@@ -1,0 +1,1 @@
+export { CourseCard, FacultyCard, BatchCard, type CourseCardProps, type FacultyCardProps, type BatchCardProps } from './Card';
